@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+/* Basic global tweaks */
+:root {
+  --card: rgba(255,255,255,0.03);
+}
+html { height: 100%; }
+body { @apply bg-gray-900 text-slate-100 font-sans; height:100%; }
+
+.light body {
+  background: #f7fafc;
+  color: #0f1724;
+}
+
+/* small helpers for card look both dark & light */
+.card {
+  @apply bg-white/5 dark:bg-slate-800/80 rounded-xl border border-white/5 p-4;
+}
